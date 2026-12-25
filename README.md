@@ -6,11 +6,11 @@
 
 <br/>
 
-<a href="https://zaafirrr.github.io/portfolio/"><b>Portfolio</b></a>
+<a href="https://zaafirrr.github.io/portfolio/"><b>Portfolio ↗</b></a>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/zaafir-exe/"><b>LinkedIn</b></a>
+<a href="https://www.linkedin.com/in/zaafir-exe/"><b>LinkedIn ↗</b></a>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="https://zaafirrr.github.io/portfolio/#contact"><b>Get in touch</b></a>
+<a href="https://zaafirrr.github.io/portfolio/#contact"><b>Get in touch ↗</b></a>
 
 </div>
 
@@ -26,9 +26,9 @@ I hold a D\*D\* in the BTEC Level 3 National Extended Diploma in IT. I'm most in
 
 | Project | What it is | Built with |
 |:--|:--|:--|
-| [**Portfolio**](https://github.com/zaafirrr/portfolio) ([live](https://zaafirrr.github.io/portfolio/)) | My personal site, in English and French, with projects, certifications, a learning roadmap and a world map of where I've been. | HTML, CSS, JavaScript |
-| [**IT Ticket Manager**](https://github.com/zaafirrr/IT-Ticket-Manager) ([live](https://zaafirrr.github.io/IT-Ticket-Manager/)) | A service desk ticket manager that runs in the browser, with undo and redo, bulk actions and a focus mode. | React, TypeScript, Vite, Vitest, Playwright |
-| [**AI Opportunity Prioritiser**](https://github.com/zaafirrr/ai-opportunity-prioritiser) | A tool for ranking AI and automation ideas so the most useful ones come first. | See the repo |
+| [**Portfolio**](https://github.com/zaafirrr/portfolio) ([live ↗](https://zaafirrr.github.io/portfolio/)) | My personal site, in English and French, with projects, certifications, a learning roadmap and a world map of where I've been. | HTML, CSS, JavaScript |
+| [**IT Ticket Manager**](https://github.com/zaafirrr/IT-Ticket-Manager) ([live ↗](https://zaafirrr.github.io/IT-Ticket-Manager/)) | A service desk ticket manager that runs in the browser, with undo and redo, bulk actions and a focus mode. Part of my apprenticeship. | React, TypeScript, Vite, Vitest, Playwright |
+| [**AI Opportunity Prioritiser**](https://github.com/zaafirrr/ai-opportunity-prioritiser) | A tool for ranking AI and automation ideas so the most useful ones come first. Part of my apprenticeship. | See the repo |
 | [**Jet Lag Calculator**](https://github.com/zaafirrr/jet-lag-calculator) | Plans how to adjust your sleep and light for a trip across time zones. | JavaScript |
 | [**Typing Speed Test**](https://github.com/zaafirrr/typing-speed-test) | A typing test that measures speed and accuracy. | JavaScript |
 
@@ -71,4 +71,4 @@ AI agents, low-code automation, cloud security and Python. I keep notes and smal
 
 ## Contact
 
-Find me on [LinkedIn](https://www.linkedin.com/in/zaafir-exe/) or use the contact section on my [portfolio](https://zaafirrr.github.io/portfolio/#contact).
+Find me on [LinkedIn ↗](https://www.linkedin.com/in/zaafir-exe/) or use the contact section on my [portfolio ↗](https://zaafirrr.github.io/portfolio/#contact).
