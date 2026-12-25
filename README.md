@@ -63,7 +63,7 @@ I hold a D\*D\* in the BTEC Level 3 National Extended Diploma in IT. I'm most in
 | **Service Desk Analyst** and **AI & Automation Apprentice**, Zinath Solutions | Service Desk Analyst since April 2024 |
 | **Assistant Administrator**, Zinath Solutions | April 2022 to April 2024 |
 | **Education** | BTEC Level 3 National Extended Diploma in IT, D\*D\* |
-| **Certifications** | Security, Compliance and Identity Fundamentals (SC-900), Azure AI Fundamentals (AI-901), EasyDMARC Certification, Linux Foundations (HackPath) |
+| **Certifications** | [Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)](https://learn.microsoft.com/api/credentials/share/en-us/ZaafirAbdulWahabShameer-1292/8BD68D318D84F132?sharingId=60EB2FDCABC4501D)<br/>[Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/ZaafirAbdulWahabShameer-1292/BCF8F7F59D062154?sharingId=60EB2FDCABC4501D)<br/>[EasyDMARC Certification](https://partner.easydmarc.com/prm/api/certificates/v1/299898/_view)<br/>[Linux Foundations, HackPath](https://hackpath.dev/certificate/cmv7yxtm0002704kzwta4vgk8) |
 
 ## Currently learning
 
