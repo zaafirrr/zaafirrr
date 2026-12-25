@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Zaafir, Service Desk Analyst and AI and Automation Apprentice, London, UK">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#121a33"/></linearGradient>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff14" stroke-width="1"/></pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#8c95ff" stop-opacity="0.28"/><stop offset="1" stop-color="#8c95ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#g)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glow)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="72" y="130" font-size="76" font-weight="700" letter-spacing="-2" fill="#f2f4ff">Zaafir</text>
+    <text x="74" y="178" font-size="26" fill="#f2f4ff">Service Desk Analyst and AI &amp; Automation Apprentice</text>
+    <text x="74" y="216" font-size="20" fill="#9aa4c7">Microsoft 365, Azure, Entra ID, automation and security. London, UK.</text>
+  </g>
+  <rect x="72" y="238" width="64" height="4" rx="2" fill="#8c95ff"/>
+</svg>
