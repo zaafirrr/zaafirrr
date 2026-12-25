@@ -58,7 +58,7 @@ I hold a D\*D\* in the BTEC Level 3 National Extended Diploma in IT. I'm most in
 
 ## Experience and credentials
 
-| | |
+| Role | Details |
 |:--|:--|
 | **Service Desk Analyst** and **AI & Automation Apprentice**, Zinath Solutions | Service Desk Analyst since April 2024 |
 | **Assistant Administrator**, Zinath Solutions | April 2022 to April 2024 |
