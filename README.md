@@ -67,7 +67,7 @@ I hold a D\*D\* in the BTEC Level 3 National Extended Diploma in IT. I'm most in
 
 ## Currently learning
 
-AI agents, low-code automation, cloud security and Python. I keep notes and small projects as I go, so this page and my repositories grow with the work.
+SC-300 is my next certification. I am also learning AI agents, low-code automation, cloud security and Python. I keep notes and small projects as I go, so this page and my repositories grow with the work.
 
 ## Contact
 
