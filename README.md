@@ -6,11 +6,13 @@
 
 <br/>
 
-<a href="https://zaafirrr.github.io/portfolio/"><b>Portfolio ↗</b></a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/zaafir-exe/"><b>LinkedIn ↗</b></a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="https://zaafirrr.github.io/portfolio/#contact"><b>Get in touch ↗</b></a>
+<a href="https://zaafirrr.github.io/portfolio/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="42"></a>&nbsp;
+<a href="https://www.linkedin.com/in/zaafir-exe/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
+<a href="https://zaafirrr.github.io/portfolio/#contact"><img src="assets/btn-contact.svg" alt="Get in touch" height="42"></a>
+
+<br/><br/>
+
+<img src="assets/status.svg" alt="Open to opportunities. Next certification: SC-300" height="36">
 
 </div>
 
@@ -63,7 +65,15 @@ I hold a D\*D\* in the BTEC Level 3 National Extended Diploma in IT. I'm most in
 | **Service Desk Analyst** and **AI & Automation Apprentice**, Zinath Solutions | Service Desk Analyst since April 2024 |
 | **Assistant Administrator**, Zinath Solutions | April 2022 to April 2024 |
 | **Education** | BTEC Level 3 National Extended Diploma in IT, D\*D\* |
-| **Certifications** | [Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)](https://learn.microsoft.com/api/credentials/share/en-us/ZaafirAbdulWahabShameer-1292/8BD68D318D84F132?sharingId=60EB2FDCABC4501D)<br/>[Microsoft Certified: Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/api/credentials/share/en-us/ZaafirAbdulWahabShameer-1292/BCF8F7F59D062154?sharingId=60EB2FDCABC4501D)<br/>[EasyDMARC Certification](https://partner.easydmarc.com/prm/api/certificates/v1/299898/_view)<br/>[Linux Foundations, HackPath](https://hackpath.dev/certificate/cmv7yxtm0002704kzwta4vgk8) |
+
+### Certifications
+
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/ZaafirAbdulWahabShameer-1292/8BD68D318D84F132?sharingId=60EB2FDCABC4501D"><img src="assets/badge-sc900.svg" alt="Microsoft SC-900"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/ZaafirAbdulWahabShameer-1292/BCF8F7F59D062154?sharingId=60EB2FDCABC4501D"><img src="assets/badge-ai901.svg" alt="Microsoft AI-901"></a>
+<a href="https://partner.easydmarc.com/prm/api/certificates/v1/299898/_view"><img src="assets/badge-easydmarc.svg" alt="EasyDMARC Certification"></a>
+<a href="https://hackpath.dev/certificate/cmv7yxtm0002704kzwta4vgk8"><img src="assets/badge-hackpath.svg" alt="HackPath Linux Foundations"></a>
+
+Each badge links to its verification page.
 
 ## Currently learning
 
