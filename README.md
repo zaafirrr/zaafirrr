@@ -27,22 +27,9 @@ I hold a D\*D\* in the BTEC Level 3 National Extended Diploma in IT. I'm most in
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" alt="Projects" width="100%"></picture>
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://zaafirrr.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img src="assets/card-portfolio-light.svg" alt="Portfolio" width="100%"></picture></a></td>
-    <td width="50%"><a href="https://zaafirrr.github.io/IT-Ticket-Manager/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tickets-dark.svg"><img src="assets/card-tickets-light.svg" alt="IT Ticket Manager" width="100%"></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://zaafirrr.github.io/ai-opportunity-prioritiser/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-prioritiser-dark.svg"><img src="assets/card-prioritiser-light.svg" alt="AI Opportunity Prioritiser" width="100%"></picture></a></td>
-    <td width="50%"><a href="https://zaafirrr.github.io/jet-lag-calculator/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jetlag-dark.svg"><img src="assets/card-jetlag-light.svg" alt="Jet Lag Calculator" width="100%"></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://zaafirrr.github.io/typing-speed-test/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-typing-dark.svg"><img src="assets/card-typing-light.svg" alt="Typing Speed Test" width="100%"></picture></a></td>
-    <td width="50%"><a href="https://github.com/zaafirrr?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img src="assets/card-more-light.svg" alt="All repositories" width="100%"></picture></a></td>
-  </tr>
-</table>
+<a href="https://github.com/zaafirrr?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" alt="My projects. Open my repositories on GitHub." width="100%"></picture></a>
 
-Each card opens the live version. Source code is in my repositories.
+Every card opens my repositories page on GitHub.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tech-dark.svg"><img src="assets/h-tech-light.svg" alt="Tech stack" width="100%"></picture>
 
