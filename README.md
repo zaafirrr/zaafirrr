@@ -4,7 +4,7 @@
   <img src="assets/banner-light.svg" alt="Zaafir, Service Desk Analyst and AI and Automation Apprentice, London, UK" width="100%">
 </picture>
 
-<br/>
+<br/><br/>
 
 <a href="https://zaafirrr.github.io/portfolio/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="42"></a>&nbsp;
 <a href="https://www.linkedin.com/in/zaafir-exe/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
@@ -27,13 +27,20 @@ I hold a D\*D\* in the BTEC Level 3 National Extended Diploma in IT. I'm most in
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" alt="Projects" width="100%"></picture>
 
-<p align="center">
-<a href="https://zaafirrr.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img src="assets/card-portfolio-light.svg" alt="Portfolio" width="49%"></picture></a>
-<a href="https://zaafirrr.github.io/IT-Ticket-Manager/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tickets-dark.svg"><img src="assets/card-tickets-light.svg" alt="IT Ticket Manager" width="49%"></picture></a>
-<a href="https://zaafirrr.github.io/ai-opportunity-prioritiser/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-prioritiser-dark.svg"><img src="assets/card-prioritiser-light.svg" alt="AI Opportunity Prioritiser" width="49%"></picture></a>
-<a href="https://zaafirrr.github.io/jet-lag-calculator/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jetlag-dark.svg"><img src="assets/card-jetlag-light.svg" alt="Jet Lag Calculator" width="49%"></picture></a>
-<a href="https://zaafirrr.github.io/typing-speed-test/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-typing-dark.svg"><img src="assets/card-typing-light.svg" alt="Typing Speed Test" width="49%"></picture></a>
-</p>
+<table>
+  <tr>
+    <td width="50%"><a href="https://zaafirrr.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img src="assets/card-portfolio-light.svg" alt="Portfolio" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://zaafirrr.github.io/IT-Ticket-Manager/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tickets-dark.svg"><img src="assets/card-tickets-light.svg" alt="IT Ticket Manager" width="100%"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://zaafirrr.github.io/ai-opportunity-prioritiser/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-prioritiser-dark.svg"><img src="assets/card-prioritiser-light.svg" alt="AI Opportunity Prioritiser" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://zaafirrr.github.io/jet-lag-calculator/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jetlag-dark.svg"><img src="assets/card-jetlag-light.svg" alt="Jet Lag Calculator" width="100%"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://zaafirrr.github.io/typing-speed-test/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-typing-dark.svg"><img src="assets/card-typing-light.svg" alt="Typing Speed Test" width="100%"></picture></a></td>
+    <td width="50%"><a href="https://github.com/zaafirrr?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"><img src="assets/card-more-light.svg" alt="All repositories" width="100%"></picture></a></td>
+  </tr>
+</table>
 
 Each card opens the live version. Source code is in my repositories.
 
